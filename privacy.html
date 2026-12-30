@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー・アカウント削除のご案内 | いきなり英単語</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #1b2230;
+      --muted: #566074;
+      --accent: #3d5afe;
+      --border: #e3e7f0;
+      --danger-bg: #fff3f2;
+      --danger-border: #f5c2c0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11151d;
+        --card: #1a202c;
+        --text: #eef2f8;
+        --muted: #a6b0c3;
+        --accent: #82a0ff;
+        --border: #2c3547;
+        --danger-bg: #2d1b1d;
+        --danger-border: #5c2e33;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 28px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 16px;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-size: 15px;
+    }
+    ul, ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+      font-size: 15px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .callout {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">いきなり英単語</div>
+      <h1>プライバシーポリシー・利用規約・アカウント削除</h1>
+      <p class="subtitle">対象アプリ：いきなり英単語（Android）</p>
+    </header>
+
+    <nav aria-label="ページ内リンク">
+      <a href="#privacy">プライバシーポリシー</a>
+      <a href="#account-deletion">アカウント・データ削除手順</a>
+      <a href="#terms">利用規約・定期購入について</a>
+      <a href="#tokushoho">特定商取引法に基づく表記</a>
+    </nav>
+
+    <section id="privacy">
+      <h2>プライバシーポリシー</h2>
+      <p>
+        「いきなり英単語」（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報を適切に取り扱います。本ポリシーでは、本アプリが取得する情報、利用目的、および管理方法について説明します。
+      </p>
+
+      <h3>1. 取得する情報と利用目的</h3>
+      <ul>
+        <li>
+          <strong>Googleアカウント認証情報（Firebase Authentication）</strong>：
+          クラウド同期時にユーザーを識別するためのユーザーID（UID）および表示名を使用します。メールアドレスはクラウドデータベースには保存しません。
+        </li>
+        <li>
+          <strong>学習データ（Cloud Firestore）</strong>：
+          英単語ごとの忘却曲線進捗、正答履歴、カスタム日本語訳、クイズ設定を、ログイン中のユーザーご本人専用のクラウド領域に同期・復元する目的でのみ保存します。
+        </li>
+        <li>
+          <strong>課金状態（Google Play Billing）</strong>：
+          Pro プランの有効状態を確認するために使用します。クレジットカード番号などの決済情報は Google Play によって処理され、開発者には一切提供されません。
+        </li>
+      </ul>
+
+      <h3>2. アプリ権限の利用目的</h3>
+      <ul>
+        <li>
+          <strong>他のアプリの上に重ねて表示</strong>：
+          設定した間隔で英単語クイズを画面上にポップアップ表示するために使用します。他のアプリの画面内容や入力情報を読み取ることはありません。
+        </li>
+        <li>
+          <strong>通知権限</strong>：
+          オーバーレイ表示がオフの際のクイズ通知および待機タイマー維持のために使用します。
+        </li>
+      </ul>
+
+      <h3>3. 第三者提供・外部サービス</h3>
+      <p>
+        本アプリは、法令に基づく場合を除き、ユーザーの個人情報を第三者に販売・提供しません。認証・データ同期および課金処理には、Google LLC が提供する Firebase（Firebase Authentication / Cloud Firestore）および Google Play サービスを利用します。広告配信 SDK は組み込んでいません。
+      </p>
+
+      <h3>4. データの保管</h3>
+      <p>
+        Google アカウントでログインしていない場合、すべての学習データはユーザーの端末内にのみ保存されます。ログインした場合のみ、ユーザーご本人のアクセスに限定されたクラウド領域へ暗号化通信（HTTPS / TLS）で同期されます。
+      </p>
+
+      <h3>5. ポリシーの変更</h3>
+      <p>
+        法令改正や機能追加に応じて本ポリシーを改定する場合があります。重要な変更がある場合は本ページおよびアプリ内でお知らせします。
+      </p>
+    </section>
+
+    <section id="account-deletion">
+      <h2>アカウントおよびクラウドデータの削除手順</h2>
+      <p>
+        Google ログインにより本アプリに保存されたクラウドデータおよび認証アカウントは、アプリ内からいつでもご自身で完全に削除できます。
+      </p>
+      <ol>
+        <li>本アプリ「いきなり英単語」を開き、下部メニューの「<strong>設定</strong>」タブを開きます。</li>
+        <li>「<strong>Googleアカウントとクラウド同期</strong>」セクションを表示します。</li>
+        <li>「<strong>クラウドデータ・アカウント削除</strong>」をタップし、確認ダイアログで削除を実行します。</li>
+      </ol>
+      <div class="callout">
+        <strong>削除されるデータの範囲</strong>：
+        Cloud Firestore に保存されているユーザープロファイル、全単語の学習進捗、クイズ設定、カスタム日本語訳、および Firebase Authentication のアカウント情報が即時削除されます。削除後の復元はできません。端末内のローカルデータを消去したい場合は、Android の端末設定から本アプリのストレージを消去するか、アプリをアンインストールしてください。
+      </div>
+    </section>
+
+    <section id="terms">
+      <h2>利用規約・定期購入について</h2>
+
+      <h3>1. 適用範囲</h3>
+      <p>
+        本規約は、本アプリ「いきなり英単語」の利用条件を定めるものです。ユーザーは本アプリを利用することで本規約に同意したものとみなされます。
+      </p>
+
+      <h3>2. 無料プランと Pro プラン（定期購入）</h3>
+      <ul>
+        <li>無料プラン：頻出上位2,500語、1回9問まで、出題間隔59分までをご利用いただけます。</li>
+        <li>Pro プラン（月額500円・税込）：全10,000語、1回10〜50問、1時間〜6時間の出題間隔が解放されます。</li>
+        <li>お支払いは Google Play アカウントへ請求され、解約手続きを行わない限り1か月ごとに自動更新されます。</li>
+        <li>解約は次回更新日の24時間前までに、Google Play ストアの「定期購入」画面（本アプリ設定内の「Google Play で管理・解約」）からいつでも行えます。</li>
+      </ul>
+
+      <h3>3. 返品・キャンセル・返金について（返金特約）</h3>
+      <p>
+        デジタルコンテンツおよびオンラインサービスの性質上、法令または Google Play の返金ポリシーにより認められる場合を除き、購入手続き完了後のキャンセルおよび日割り計算による返金には応じられません。課金に関する返金申請は Google Play の所定の手続きを通じて行われるものとします。
+      </p>
+
+      <h3>4. 知的財産権および無断複製の禁止・違反時の措置</h3>
+      <ul>
+        <li>
+          本アプリに関するプログラム、画面デザイン、アイコン、文章、収録単語データ（配列・日本語訳・カテゴリ構成等を含みます）その他一切のコンテンツに関する著作権、商標権その他の知的財産権は、開発者または正当な権利者に帰属します。
+        </li>
+        <li>
+          開発者の事前の書面による承諾なく、本アプリまたは収録データの全部または一部の複製、転載、抽出、販売、貸与、公衆送信、再配布（非公式な APK 配布サイトへのアップロードを含みます）、改変、逆コンパイル、逆アセンブル、リバースエンジニアリング、ならびに課金機能や利用制限を不正に回避・改ざんする行為を禁止します。
+        </li>
+        <li>
+          上記の違反行為（無断複製・データ流用・改ざん版の配布等）が確認された場合、開発者は事前通知なく利用停止等の措置を講じるとともに、配信プラットフォームへの削除申立て、および著作権法・不正競争防止法その他の法令に基づく差止請求・損害賠償請求等の法的措置を講じる場合があります。
+        </li>
+      </ul>
+
+      <h3>5. その他の禁止事項</h3>
+      <p>
+        不正アクセス、クラウド基盤への過度な負荷をかける行為、その他法令または公序良俗に反する行為を禁止します。
+      </p>
+
+      <h3>6. 免責事項および損害賠償の上限</h3>
+      <p>
+        収録単語・日本語訳・発音の正確性には十分配慮していますが、学習成果や完全性を保証するものではありません。端末の省電力設定や OS 仕様により、定期出題のタイミングが前後したり表示が制限されたりする場合があります。
+      </p>
+      <p>
+        開発者の故意または重過失による場合を除き、本アプリの利用または利用不能によりユーザーに生じた損害について開発者が賠償責任を負う場合であっても、その賠償額は当該損害が発生した月にユーザーが本アプリに対して支払った利用料金の総額（無料プランの場合は500円）を上限とします。
+      </p>
+
+      <h3>7. サービス内容の変更・終了</h3>
+      <p>
+        開発者は、事前の通知またはアプリ内での案内により、本アプリの機能・料金・提供内容を変更または終了することがあります。
+      </p>
+
+      <h3>8. 準拠法・合意管轄</h3>
+      <p>
+        本規約の解釈および適用は日本法に準拠します。本アプリに関してユーザーと開発者の間で紛争が生じた場合、開発者の所在地を管轄する裁判所を第一審の専属的合意管轄裁判所とします。
+      </p>
+    </section>
+
+    <section id="tokushoho">
+      <h2>特定商取引法に基づく表記</h2>
+      <ul>
+        <li><strong>販売事業者</strong>：Google Play ストアの本アプリ掲載ページ（デベロッパー情報）に記載のとおりとします。</li>
+        <li><strong>所在地・電話番号</strong>：法令に基づく請求があった場合、遅滞なく開示いたします。</li>
+        <li><strong>販売価格</strong>：Pro プラン 月額500円（税込）※購入時に Google Play 決済画面へ表示される金額に準じます。</li>
+        <li><strong>商品代金以外の必要料金</strong>：アプリのダウンロードおよびクラウド同期等にかかるインターネット通信料（ユーザー負担）。</li>
+        <li><strong>支払方法および支払時期</strong>：Google Play が定める決済方法により、購入確定時および毎月自動更新時に課金されます。</li>
+        <li><strong>役務の提供時期</strong>：Google Play での決済完了後、ただちに Pro プランの機能が利用可能となります。</li>
+        <li><strong>解約方法</strong>：次回更新日の24時間前までに、Google Play ストアの「定期購入」画面（本アプリ設定内の「Google Play で管理・解約」）からいつでも解約できます。</li>
+        <li><strong>返品・キャンセルについて（返金特約）</strong>：デジタルコンテンツおよびオンラインサービスの性質上、法令または Google Play の返金ポリシーにより認められる場合を除き、購入手続き完了後のキャンセルおよび返金（日割り精算を含みます）には応じられません。</li>
+        <li><strong>動作環境</strong>：Android 7.0（API 24）以上</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 いきなり英単語 All Rights Reserved. 無断複製・転載・再配布を禁じます。</p>
+    </footer>
+  </main>
+</body>
+</html>
